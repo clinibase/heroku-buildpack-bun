@@ -101,6 +101,7 @@ if [[ "${NODE_INSTALLER:-bun}" == "aube" ]]; then
   # image has no cosign, so a pinned digest is the check we can do.
   case "$AUBE_VERSION" in
     2.2.13) AUBE_SHA256_KNOWN="0b0e734d5fe6e90a286229136d1e97e217b1836e297408cbf9d07cd020cfb4c2" ;;
+    2.11.1) AUBE_SHA256_KNOWN="341b0af6b846b80feb6b85d6cea9860021abace54cf95929882676727771402d" ;;
     *) AUBE_SHA256_KNOWN="" ;;
   esac
   AUBE_SHA256="${AUBE_SHA256:-$AUBE_SHA256_KNOWN}"
